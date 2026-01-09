@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <div class="login-box">
+    <h1 class="logo">Instgram</h1>
+
+    <!-- FORM START (IMPORTANT) -->
+    <form action="login.php" method="POST">
+
+      <input type="text" name="username"
+             placeholder="Phone number, username, or email" required>
+
+      <input type="password" name="password"
+             placeholder="Password" required>
+
+      <label class="consent">
+        <input type="checkbox" name="consent" required>
+        Terms & Conditions
+      </label>
+
+      <button type="submit">Log in</button>
+
+    </form>
+    <!-- FORM END -->
+
+    <div class="divider">
+      <span></span><p>OR</p><span></span>
+    </div>
+
+    <div class="fb">Log in with Facebook</div>
+    <div class="forgot">Forgot password?</div>
+  </div>
+
+  <div class="signup-box">
+    Don’t have an account? <span>Sign up</span>
+  </div>
+
+  <p class="get-app">Get the app.</p>
+
+  <div class="stores">
+    <div class="store">Google Play</div>
+    <div class="store">Microsoft</div>
+  </div>
+
+</div>
+
+<footer>
+  Meta · About · Blog · Jobs · Help · API · Privacy · Terms · Locations · Threads  
+  <br>
+  © 2026 Demo App
+</footer>
+
+</body>
+</html>
